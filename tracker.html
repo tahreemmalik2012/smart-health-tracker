@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tracker | Smart Health</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📝 Daily Health Tracker</h1>
+
+  <div class="box">
+
+    <label>🏃 Steps Taken</label>
+    <input type="number" id="steps">
+
+    <label>💧 Water Intake (glasses)</label>
+    <input type="number" id="water">
+
+    <label>😴 Sleep Hours</label>
+    <input type="number" id="sleep">
+
+    <label>🏋 Exercise Minutes</label>
+    <input type="number" id="exercise">
+
+    <label>📚 Study Hours</label>
+    <input type="number" id="study">
+
+    <label>😊 Mood</label>
+    <select id="mood">
+      <option>Happy</option>
+      <option>Okay</option>
+      <option>Sad</option>
+    </select>
+
+    <button onclick="goToReport()">Generate Wellness Report 📊</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
